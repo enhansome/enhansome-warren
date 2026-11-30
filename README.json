@@ -16,10 +16,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-09-02T02:10:47Z",
-            "open_issues": 103,
+            "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544796,
+            "stars": 545419,
             "topics": [
               "awesome",
               "awesome-list",
@@ -42,11 +42,11 @@
             "id": 13491895,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-27T01:01:33Z",
-            "open_issues": 132,
+            "last_commit": "2026-11-30T19:27:03Z",
+            "open_issues": 139,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402450,
+            "stars": 402528,
             "topics": [
               "books",
               "education",
@@ -73,7 +73,7 @@
             "open_issues": 19,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 337910,
+            "stars": 338163,
             "topics": [
               "awesome",
               "awesome-list",
@@ -101,7 +101,7 @@
             "open_issues": 256,
             "owner": "jlevy",
             "repo": "the-art-of-command-line",
-            "stars": 162854,
+            "stars": 162864,
             "topics": [
               "bash",
               "documentation",
@@ -125,11 +125,11 @@
             "id": 3482588,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-29T11:09:37Z",
+            "last_commit": "2026-11-30T11:11:27Z",
             "open_issues": 13,
             "owner": "danielmiessler",
             "repo": "SecLists",
-            "stars": 75028,
+            "stars": 75055,
             "topics": []
           },
           "first_seen": "2026-08-28T18:48:35.980Z"
@@ -147,10 +147,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-21T15:00:51Z",
-            "open_issues": 207,
+            "open_issues": 212,
             "owner": "lukasz-madon",
             "repo": "awesome-remote-job",
-            "stars": 51331,
+            "stars": 51364,
             "topics": [
               "awesome",
               "awesome-list",
@@ -175,7 +175,7 @@
             "open_issues": 93,
             "owner": "floodsung",
             "repo": "Deep-Learning-Papers-Reading-Roadmap",
-            "stars": 39607,
+            "stars": 39605,
             "topics": [
               "deep-learning"
             ]
@@ -195,10 +195,10 @@
             "language": "Ruby",
             "license": null,
             "last_commit": "2024-06-02T22:46:41Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33814,
+            "stars": 33818,
             "topics": []
           },
           "first_seen": "2026-08-28T18:48:35.980Z"
@@ -246,7 +246,7 @@
             "open_issues": 204,
             "owner": "CamDavidsonPilon",
             "repo": "Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
-            "stars": 28213,
+            "stars": 28215,
             "topics": [
               "bayesian-methods",
               "data-science",
@@ -271,10 +271,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-25T12:15:45Z",
-            "open_issues": 194,
+            "open_issues": 195,
             "owner": "enaqx",
             "repo": "awesome-pentest",
-            "stars": 27879,
+            "stars": 27883,
             "topics": [
               "awesome",
               "awesome-list"
@@ -298,7 +298,7 @@
             "open_issues": 92,
             "owner": "MostlyAdequate",
             "repo": "mostly-adequate-guide",
-            "stars": 23816,
+            "stars": 23814,
             "topics": [
               "functional-programming",
               "javascript",
@@ -324,7 +324,7 @@
             "open_issues": 86,
             "owner": "SamyPesse",
             "repo": "How-to-Make-a-Computer-Operating-System",
-            "stars": 22395,
+            "stars": 22392,
             "topics": []
           },
           "first_seen": "2026-08-28T18:48:35.980Z"
@@ -345,7 +345,7 @@
             "open_issues": 28,
             "owner": "hemanth",
             "repo": "functional-programming-jargon",
-            "stars": 18747,
+            "stars": 18746,
             "topics": [
               "awesome-list",
               "education",
@@ -370,10 +370,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-05T23:20:38Z",
-            "open_issues": 10,
+            "open_issues": 14,
             "owner": "jnv",
             "repo": "lists",
-            "stars": 11688,
+            "stars": 11691,
             "topics": [
               "awesome",
               "awesome-list",
@@ -400,7 +400,7 @@
             "open_issues": 19,
             "owner": "engineerapart",
             "repo": "TheRemoteFreelancer",
-            "stars": 7619,
+            "stars": 7620,
             "topics": [
               "freelance-talent",
               "freelancer",
@@ -427,7 +427,7 @@
             "open_issues": 39,
             "owner": "redecentralize",
             "repo": "alternative-internet",
-            "stars": 5707,
+            "stars": 5708,
             "topics": [
               "decentralization",
               "decentralized-applications"
@@ -475,7 +475,7 @@
             "open_issues": 22,
             "owner": "maduce",
             "repo": "fosscad-repo",
-            "stars": 1883,
+            "stars": 1884,
             "topics": [
               "3dprinting",
               "cad",
@@ -521,7 +521,7 @@
             "open_issues": 6,
             "owner": "Hunter-Github",
             "repo": "awesome-space-books",
-            "stars": 174,
+            "stars": 175,
             "topics": [
               "aerospace-engineering",
               "awesome",
@@ -612,7 +612,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:41:02.780Z",
+    "last_updated": "2026-11-30T19:27:49.672Z",
     "original_repository_info": {
       "archived": false,
       "description": "Links to lose yourself in, curated from HN and other sources",
